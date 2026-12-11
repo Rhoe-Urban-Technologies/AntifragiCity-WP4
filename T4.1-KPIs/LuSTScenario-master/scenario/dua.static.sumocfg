@@ -23,7 +23,7 @@ Author: Lara CODECA [codeca@gmail.com]
 
     <time>
         <begin value="0"/>
-        <end value="21600"/> # changed to 1/4 of running time for testing purposes 
+        <end value="90000"/> <!-- 25 h, so that the trips of the last hour can finish; matches get_benchmark.py -->
         <step-length value="1"/>
     </time>
 
